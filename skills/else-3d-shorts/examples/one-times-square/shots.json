@@ -1,0 +1,21 @@
+[
+ {"id": "hook", "word": 0, "world": "square", "about": "The tower glows, bills fly off the signs", "still": true},
+ {"id": "empty", "word": 9, "world": "inside", "about": "Inside: one chair, one bulb", "whip": [1, 0]},
+ {"id": "roof", "word": 14, "world": "roof", "about": "The ball drops, 2027 lights up", "whip": [0, 1]},
+ {"id": "tenants", "word": 26, "world": "square", "about": "1996: lights go off, tenants leave", "whip": [1, 0]},
+ {"id": "idea", "word": 33, "world": "office", "about": "The owner gets an idea", "whip": [-1, 0]},
+ {"id": "rent", "word": 40, "world": "office", "about": "FOR RENT moves from the door to the wall", "whip": [1, 0]},
+ {"id": "wrap", "word": 47, "world": "square", "about": "Billboards slam over the windows", "whip": [0, -1]},
+ {"id": "sony", "word": 57, "world": "sony", "about": "FOR RENT flips to Sony", "whip": [1, 0]},
+ {"id": "dunkin", "word": 64, "world": "donut", "about": "Doughnut and cash", "whip": [-1, 0]},
+ {"id": "share", "word": 67, "world": "donut", "about": "Doughnut chart fills to 85%", "whip": [0, 1]},
+ {"id": "ask", "word": 75, "world": "ask", "about": "Why pay that much?", "whip": [1, 0]},
+ {"id": "crowd", "word": 79, "world": "square", "about": "220,000 people a day", "whip": [-1, 0]},
+ {"id": "billion", "word": 87, "world": "tv", "about": "A wall of screens", "whip": [0, 1]},
+ {"id": "twist", "word": 99, "world": "square", "about": "$500 million rebuild", "whip": [1, 0]},
+ {"id": "in", "word": 107, "world": "square", "about": "Doors open", "whip": [0, 1]},
+ {"id": "ticket", "word": 112, "world": "square", "about": "Your hand holds a $30 ticket", "whip": [1, 0]},
+ {"id": "window", "word": 117, "world": "square", "about": "Visitors look out of a billboard", "whip": [0, -1]},
+ {"id": "past", "word": 124, "world": "square", "about": "Look past the ball", "whip": [-1, 0]},
+ {"id": "signs", "word": 131, "world": "square", "about": "The signs, back to the first frame", "whip": [0, 1], "still": true}
+]

@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+film.bundle.js
+skills/else-3d-shorts/examples/one-times-square/film.js
+skills/else-3d-shorts/starter/film.js
+fr/
+s/
+audio/
+*.mp4
+*.wav
+*.mp3

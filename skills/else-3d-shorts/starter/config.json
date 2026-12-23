@@ -1,0 +1,44 @@
+{
+ "colors": {
+  "approved": "#2EC4B6",
+  "declined": "#E63946",
+  "gold": "#FFD166",
+  "ink": "#14172E",
+  "rim": "#FFF4E0",
+  "text": "#FFF4E0",
+  "skin": "#FFFFFF"
+ },
+ "text": {
+  "hook_1": "Small line first",
+  "hook_2": "BIG NUMBER",
+  "proof": "THE PROOF"
+ },
+ "caption": {
+  "y": 1262,
+  "size": 76
+ },
+ "captionWords": {},
+ "camera": {
+  "shake": 1,
+  "whip": 1
+ },
+ "cover": {
+  "cover-1080x1920": {
+   "size": [
+    1080,
+    1920
+   ],
+   "t": 1,
+   "lines": [
+    [
+     "BIG NUMBER",
+     540,
+     330,
+     200,
+     "#FFD166",
+     985
+    ]
+   ]
+  }
+ }
+}

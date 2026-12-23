@@ -1,0 +1,8 @@
+{
+  "name": "claude-else-shorts-skill",
+  "description": "Skills for making The Else's Shorts",
+  "owner": { "name": "Gnanasai98" },
+  "plugins": [
+    { "name": "else-shorts", "source": "./", "description": "Make 3D cartoon Shorts for The Else" }
+  ]
+}

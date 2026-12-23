@@ -1,0 +1,5 @@
+[
+ {"id": "hook", "word": 0, "world": "street", "about": "Hero object, title, host", "still": true},
+ {"id": "proof", "word": 5, "world": "desk", "whip": [0, 1], "about": "Your hand holds the number"},
+ {"id": "loop", "word": 11, "world": "street", "whip": [1, 0], "about": "Back to the first frame", "still": true}
+]

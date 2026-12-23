@@ -1,0 +1,126 @@
+{
+ "colors": {
+  "approved": "#2EC4B6",
+  "declined": "#E63946",
+  "gold": "#FFD166",
+  "ink": "#14172E",
+  "rim": "#FFF4E0",
+  "text": "#FFF4E0",
+  "skin": "#FFFFFF"
+ },
+ "text": {
+  "hook_1": "This New York tower made about",
+  "hook_2": "$23 MILLION",
+  "hook_3": "A YEAR",
+  "empty": "ALMOST EMPTY",
+  "floors": "INSIDE?",
+  "nye": "New Year’s Eve",
+  "drop": "BALL DROP",
+  "year96": "1996",
+  "gone": "last office tenants out",
+  "idea": "BETTER IDEA",
+  "inside": "INSIDE",
+  "outside": "OUTSIDE",
+  "wrap": "BILLBOARDS",
+  "sony": "Sony",
+  "sony_n": 4000000,
+  "dunkin": "Dunkin’ Donuts",
+  "dunkin_n": 3600000,
+  "per": "a year, 2012",
+  "share_1": "The money came",
+  "share_2": "FROM SIGNS",
+  "why": "WHY?",
+  "people": 220000,
+  "people_l": "people a day",
+  "billion": "~1 BILLION",
+  "billion_l": "said to watch",
+  "twist": "THE TWIST",
+  "cost": 500000000,
+  "cost_l": "rebuild (about)",
+  "open": "OPEN AGAIN",
+  "from": "tickets from",
+  "dec": "DEC 31",
+  "past": "PAST THE BALL",
+  "signs": "THE SIGNS"
+ },
+ "caption": {
+  "y": 1262,
+  "size": 76
+ },
+ "captionWords": {
+  "64": "Dunkin’",
+  "126": "December 31"
+ },
+ "camera": {
+  "shake": 1,
+  "whip": 1
+ },
+ "cover": {
+  "cover-1080x1920": {
+   "size": [
+    1080,
+    1920
+   ],
+   "t": 2.2,
+   "lines": [
+    [
+     "ALMOST EMPTY.",
+     540,
+     180,
+     140,
+     "#FFF4E0",
+     985
+    ],
+    [
+     "$23M",
+     540,
+     395,
+     240,
+     "#FFD166",
+     985
+    ],
+    [
+     "A YEAR?!",
+     540,
+     520,
+     122,
+     "#FFF4E0",
+     985
+    ]
+   ]
+  },
+  "thumbnail-1280x720": {
+   "size": [
+    1280,
+    720
+   ],
+   "t": 42.15,
+   "lines": [
+    [
+     "EMPTY?",
+     1035,
+     200,
+     170,
+     "#FFF4E0",
+     440
+    ],
+    [
+     "$23M",
+     1035,
+     430,
+     220,
+     "#FFD166",
+     450
+    ],
+    [
+     "A YEAR",
+     1035,
+     580,
+     130,
+     "#FFF4E0",
+     440
+    ]
+   ]
+  }
+ }
+}

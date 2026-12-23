@@ -1,0 +1,6 @@
+numpy
+scipy
+pillow
+edge-tts
+certifi
+# only to rebuild meshes.json: scikit-image
